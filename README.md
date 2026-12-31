@@ -10,6 +10,8 @@
 
 How do LLM agents plan when the people they talk to might lie? This repository implements a reproducible benchmark for long-horizon planning in text-based worlds where NPCs can be truthful, deceptive, or strategically manipulative. Agents collect sigils and unlock a vault while deciding which claims to trust; we compare four LLM agent architectures—from a naive baseline to belief-tracking and reflection—across deception levels, world sizes, and model families.
 
+**Result:** on GPT-OSS-120B, the Belief-Tracking and Memory+Trust agents complete 100% of tasks at every deception level, matching the oracle, while a naive agent completes 64% and a reflection-enhanced one 28%.
+
 ## Deliverables
 
 | Artifact | Description |
